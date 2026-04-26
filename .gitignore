@@ -4,3 +4,15 @@
 .intellijPlatform
 .kotlin
 build
+
+# Plugin signing material — never commit. Real keys live outside the repo
+# (e.g. ~/.s3xplorer-signing/) and are referenced via CERTIFICATE_CHAIN_FILE
+# and PRIVATE_KEY_FILE; this is a safety net in case a key is dropped here by mistake.
+*.pem
+*.crt
+*.csr
+*.p12
+*.pfx
+*.jks
+
+.env

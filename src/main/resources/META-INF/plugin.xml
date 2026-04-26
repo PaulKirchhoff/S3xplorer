@@ -1,9 +1,8 @@
 <!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
 <idea-plugin>
-    <!-- TODO: finalize id / name / vendor before first Marketplace upload (see ai-context/tasks.md T0.1 / T1.3 / T8.1) -->
     <id>de.paulkirchhoff.s3xplorer</id>
     <name>S3xplorer</name>
-    <vendor email="paulkirchhoffbln@gmail.com">Paul Kirchhoff</vendor>
+    <vendor email="dev@paul-kirchhoff.de" url="https://github.com/PaulKirchhoff">Paul Kirchhoff</vendor>
 
     <!-- Cross-IDE-first: only depend on the platform module (see ai-context/decisions.md ADR-0006) -->
     <depends>com.intellij.modules.platform</depends>
