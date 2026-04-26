@@ -1,0 +1,37 @@
+<!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
+<idea-plugin>
+    <!-- TODO: finalize id / name / vendor before first Marketplace upload (see ai-context/tasks.md T0.1 / T1.3 / T8.1) -->
+    <id>de.paulkirchhoff.s3xplorer</id>
+    <name>S3xplorer</name>
+    <vendor email="paulkirchhoffbln@gmail.com">Paul Kirchhoff</vendor>
+
+    <!-- Cross-IDE-first: only depend on the platform module (see ai-context/decisions.md ADR-0006) -->
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <!-- Secret storage adapter (ADR-0007) -->
+        <applicationService
+            serviceImplementation="de.paulkirchhoff.s3xplorer.infrastructure.intellij.credentialstore.PasswordSafeCredentialStore"/>
+
+        <!-- Non-sensitive plugin settings (PersistentStateComponent) -->
+        <applicationService
+            serviceImplementation="de.paulkirchhoff.s3xplorer.infrastructure.intellij.settings.S3xplorerSettings"/>
+
+        <!-- Settings page: Settings | Tools | S3xplorer -->
+        <applicationConfigurable
+            parentId="tools"
+            id="de.paulkirchhoff.s3xplorer.settings"
+            displayName="S3xplorer"
+            instance="de.paulkirchhoff.s3xplorer.infrastructure.intellij.settings.S3xplorerConfigurable"/>
+
+        <!-- Tool window on the right side of the IDE -->
+        <toolWindow
+            id="S3xplorer"
+            anchor="right"
+            icon="AllIcons.Nodes.Folder"
+            factoryClass="de.paulkirchhoff.s3xplorer.infrastructure.intellij.toolwindow.S3xplorerToolWindowFactory"/>
+
+        <!-- Balloon + Event Log group for non-modal user feedback -->
+        <notificationGroup id="S3xplorer" displayType="BALLOON"/>
+    </extensions>
+</idea-plugin>

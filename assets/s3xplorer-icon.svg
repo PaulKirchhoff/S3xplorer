@@ -1,0 +1,97 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">S3xplorer Plugin Icon</title>
+  <desc id="desc">A marketplace-ready app icon for S3xplorer, showing a cloud, S3 bucket and file explorer panel on a dark blue rounded square background.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="124" y1="66" x2="900" y2="958" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#061B3A"/>
+      <stop offset="0.52" stop-color="#07152F"/>
+      <stop offset="1" stop-color="#020B1D"/>
+    </linearGradient>
+
+    <radialGradient id="bgGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(512 506) rotate(90) scale(484)">
+      <stop offset="0" stop-color="#0EA5E9" stop-opacity="0.28"/>
+      <stop offset="0.55" stop-color="#2563EB" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#020B1D" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="s3Blue" x1="294" y1="345" x2="553" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.48" stop-color="#0EA5E9"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+
+    <linearGradient id="bucketFill" x1="256" y1="540" x2="553" y2="824" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.42" stop-color="#0EA5E9"/>
+      <stop offset="1" stop-color="#1E40AF"/>
+    </linearGradient>
+
+    <linearGradient id="folderFill" x1="623" y1="587" x2="704" y2="671" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#0284C7"/>
+    </linearGradient>
+
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000000" flood-opacity="0.32"/>
+    </filter>
+
+    <filter id="textShadow" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect x="48" y="48" width="928" height="928" rx="164" fill="url(#bg)"/>
+  <rect x="48" y="48" width="928" height="928" rx="164" fill="url(#bgGlow)"/>
+
+  <!-- Subtle diagonal accent -->
+  <path d="M71 283C142 173 253 100 393 61H811C891 61 957 126 957 206V784C957 858 904 921 832 934L71 283Z" fill="#0EA5E9" opacity="0.04"/>
+
+  <!-- Cloud outline -->
+  <path d="M219 608
+           C171 592 137 548 137 496
+           C137 433 188 382 251 382
+           C267 382 282 385 296 391
+           C324 309 402 250 494 250
+           C593 250 676 319 697 412
+           C717 401 741 395 766 395
+           C834 395 889 450 889 518
+           C889 554 874 587 850 610"
+        stroke="#F8FAFC" stroke-width="32" stroke-linecap="round" stroke-linejoin="round" fill="none" filter="url(#softShadow)"/>
+
+  <!-- Explorer panel -->
+  <rect x="580" y="563" width="285" height="247" rx="22" fill="#071A37" stroke="#F8FAFC" stroke-width="20" filter="url(#softShadow)"/>
+  <path d="M625 621H678V654H625V621Z" fill="url(#folderFill)"/>
+  <path d="M625 610H654L666 621H625V610Z" fill="#7DD3FC"/>
+  <rect x="700" y="620" width="116" height="13" rx="6.5" fill="#86A8E7" opacity="0.7"/>
+
+  <path d="M625 693H678V726H625V693Z" fill="url(#folderFill)"/>
+  <path d="M625 682H654L666 693H625V682Z" fill="#7DD3FC"/>
+  <rect x="700" y="692" width="116" height="13" rx="6.5" fill="#86A8E7" opacity="0.7"/>
+
+  <path d="M625 765H678V798H625V765Z" fill="url(#folderFill)"/>
+  <path d="M625 754H654L666 765H625V754Z" fill="#7DD3FC"/>
+  <rect x="700" y="764" width="116" height="13" rx="6.5" fill="#86A8E7" opacity="0.7"/>
+
+  <!-- Bucket -->
+  <g filter="url(#softShadow)">
+    <path d="M245 556
+             C250 543 285 532 373 528
+             C461 524 552 530 574 552
+             L528 816
+             C523 848 487 863 401 863
+             C315 863 278 848 273 816
+             L245 556Z" fill="url(#bucketFill)" stroke="#F8FAFC" stroke-width="20" stroke-linejoin="round"/>
+    <ellipse cx="409" cy="556" rx="166" ry="38" fill="#0EA5E9" stroke="#F8FAFC" stroke-width="20"/>
+    <ellipse cx="409" cy="556" rx="132" ry="22" fill="#38BDF8" opacity="0.22"/>
+    <path d="M436 684C498 683 542 699 570 729C594 756 618 752 628 732C638 712 621 690 592 685" stroke="#F8FAFC" stroke-width="15" stroke-linecap="round" fill="none"/>
+    <circle cx="417" cy="685" r="31" fill="#0F62D9" stroke="#F8FAFC" stroke-width="15"/>
+  </g>
+
+  <!-- Wordmark -->
+  <g filter="url(#textShadow)">
+    <text x="291" y="484" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="116" font-weight="800" letter-spacing="-6" fill="url(#s3Blue)">S3</text>
+    <text x="430" y="484" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="96" font-weight="700" letter-spacing="-5" fill="#F8FAFC">xplorer</text>
+  </g>
+</svg>
